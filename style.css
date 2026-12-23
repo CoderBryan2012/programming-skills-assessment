@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+header {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: white;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+.intro,
+.assessment-section,
+.results {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.assessment-section > p {
+    margin-bottom: 18px;
+}
+
+.assessment-section label {
+    display: block;
+    margin: 12px 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.question label {
+    font-weight: bold;
+}
+
+select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary-button {
+    background-color: #2563eb;
+    color: white;
+}
+
+.primary-button:hover {
+    background-color: #1d4ed8;
+}
+
+.secondary-button {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    margin-top: 20px;
+}
+
+.results h3 {
+    color: #1d4ed8;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.results p {
+    margin-bottom: 8px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header,
+    .intro,
+    .assessment-section,
+    .results {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Skills Assessment</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Programming Skills Assessment</h1>
+        <p>Evaluate your current knowledge and identify your training needs.</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Learner Assessment</h2>
+            <p>
+                Answer the questions below as accurately as possible.
+                This is a diagnostic assessment, not a graded test.
+            </p>
+        </section>
+
+        <form id="assessmentForm">
+
+        <section class="assessment-section">
+            <h2>1. Learner Information</h2>
+
+            <div class="question">
+                <label for="learnerName">Full Name</label>
+                <input
+                    type="text"
+                    id="learnerName"
+                    name="learnerName"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div class="question">
+                <label for="assessmentDate">Assessment Date</label>
+                <input
+                    type="date"
+                    id="assessmentDate"
+                    name="assessmentDate"
+                    required>
+                </div>
+            </section>
+
+            <section class="assessment-section">
+                <h2>2. Programming Experience</h2>
+                <p>How would you describe your overall programming experience?</p>
+
+                <label>
+                    <input type="radio" name="experience" value="Beginner" required>
+                    Beginner — I have little or no programming experience.
+                </label>
+
+                <label>
+                    <input type="radio" name="experience" value="Basic">
+                    Basic — I understand some programming concepts.
+                </label>
+
+                <label>
+                    <input type="radio" name="experience" value="Intermediate">
+                    Intermediate — I can write programs independently.
+                </label>
+
+                <label>
+                    <input type="radio" name="experience" value="Advanced">
+                    Advanced — I can develop more complex applications.
+                </label>
+            </section>
+
+            <section class="assessment-section">
+                <h2>3. Technical Knowledge</h2>
+                <p>Select the level that best describes your knowledge in each area.</p>
+
+                <div class="question">
+                    <label for="html">HTML and CSS</label>
+                    <select id="html" name="html" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label for="javascript">JavaScript and TypeScript</label>
+                    <select id="javascript" name="javascript" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label for="sql">SQL and Databases</label>
+                    <select id="sql" name="sql" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label for="python">Python Programming</label>
+                    <select id="python" name="python" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label for="ai">Artificial Intelligence and Machine Learning</label>
+                    <select id="ai" name="ai" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label for="genai">Generative AI</label>
+                    <select id="genai" name="genai" required>
+                        <option value="">Select your level</option>
+                        <option>Not familiar</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="assessment-section">
+                <h2>4. Practical Experience</h2>
+                <p>Which of these have you worked on? Select all that apply.</p>
+
+                <label>
+                    <input type="checkbox" name="projects" value="Websites">
+                    Building websites
+                </label>
+
+                <label>
+                    <input type="checkbox" name="projects" value="Python applications">
+                    Creating Python applications
+                </label>
+
+                <label>
+                    <input type="checkbox" name="projects" value="Databases">
+                    Working with databases
+                </label>
+
+                <label>
+                    <input type="checkbox" name="projects" value="AI projects">
+                    Building AI-related projects
+                </label>
+
+                <label>
+                    <input type="checkbox" name="projects" value="Automation">
+                    Creating automation tools
+                </label>
+
+                <label>
+                    <input type="checkbox" name="projects" value="None">
+                    None of the above
+                </label>
+            </section>
+
+            <section class="assessment-section">
+                <h2>5. Technical Knowledge Test</h2>
+                <p><b>What is the output of the following code?</b></p>
+                <pre><code>
+                numbers = [2, 4, 6]
+                print(sum(numbers))
+                </code></pre>
+
+                <label>
+                    <input type="radio" name="python_question" value="A" required>
+                    24
+                </label>
+
+                <label>
+                    <input type="radio" name="python_question" value="B">
+                    12
+                </label>
+
+                <label>
+                    <input type="radio" name="python_question" value="C">
+                    10
+                </label>
+
+                <p><b>Which HTML element is used to create a hyperlink?</b></p>
+
+                <label>
+                    <input type="radio" name="html_question" value="A" required>
+                    &lt;link&gt;
+                </label>
+
+                <label>
+                    <input type="radio" name="html_question" value="B">
+                    &lt;a&gt;
+                </label>
+
+                <label>
+                    <input type="radio" name="html_question" value="C">
+                    &lt;href&gt;
+                </label>
+
+            <p><b>What is CSS primarily used for?</b></p>
+
+                <label>
+                    <input type="radio" name="css_question" value="A" required>
+                    Storing website data
+                </label>
+
+                <label>
+                    <input type="radio" name="css_question" value="B">
+                    Executing server-side code
+                </label>
+
+                <label>
+                    <input type="radio" name="css_question" value="C">
+                    Styling and formatting web pages
+                </label>
+
+                <p><b>Which keyword declares a variable that cannot be reassigned?</b></p>
+
+                <label>
+                    <input type="radio" name="javascript_question" value="A" required>
+                    <code>const</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="javascript_question" value="B">
+                    <code>let</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="javascript_question" value="C">
+                    <code>var</code>
+                </label>
+
+                <p><b>Which SQL command retrieves data from a database table?</b></p>
+
+                <label>
+                    <input type="radio" name="sql_question" value="A" required>
+                    <code>SELECT</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="sql_question" value="B">
+                    <code>INSERT</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="sql_question" value="C">
+                    <code>UPDATE</code>
+                </label>
+
+                <p><b>What is the primary purpose of training data in machine learning?</b></p>
+
+                <label>
+                    <input type="radio" name="ai_question" value="A" required>
+                    <code>To execute SQL queries</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="ai_question" value="B">
+                    <code>To design a website's appearance</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="ai_question" value="C">
+                    <code>To teach a model patterns from examples</code>
+                </label>
+
+                <p><b>What is a Large Language Model (LLM) primarily designed to do?</b></p>
+
+                <label>
+                    <input type="radio" name="genai_question" value="A" required>
+                    <code>Generate and process human language</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="genai_question" value="B">
+                    <code>Replace database systems</code>
+                </label>
+
+                <label>
+                    <input type="radio" name="genai_question" value="C">
+                    <code>Manage computer hardware</code>
+                </label>
+
+            </section>
+            
+
+            <section class="assessment-section">
+                <h2>6. Learning Goals</h2>
+                <p>What would you like to learn? Select all that apply.</p>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Web development">
+                    Web development
+                </label>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Python development">
+                    Python development
+                </label>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Database development">
+                    Database development
+                </label>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Machine learning">
+                    Machine learning
+                </label>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Generative AI">
+                    Generative AI
+                </label>
+
+                <label>
+                    <input type="checkbox" name="goals" value="Building real-world projects">
+                    Building real-world projects
+                </label>
+            </section>
+
+            <button type="submit" class="primary-button">
+                Submit Assessment
+            </button>
+
+        </form>
+
+        <section id="results" class="results" hidden>
+            <h2>Assessment Summary</h2>
+            <p>Your responses are ready for instructor review.</p>
+            <div id="summary"></div>
+            <button type="button" id="resetButton" class="secondary-button">
+                Start Again
+            </button>
+        </section>
+    </main>
+</body>
+</html>
